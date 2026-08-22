@@ -20,19 +20,19 @@
     "dev": "tsx ./main.ts"
   },
   "dependencies": {
-    "@nuxt/cli": "3.31.3",
-    "@nuxt/kit": "^4.2.2",
-    "c12": "^3.3.3",
-    "citty": "^0.1.6",
-    "defu": "^6.1.4",
+    "@nuxt/cli": "3.37.0",
+    "@nuxt/kit": "^4.5.2",
+    "c12": "^4.0.0-beta.5",
+    "citty": "^0.2.2",
+    "defu": "^6.1.7",
     "scule": "^1.3.0",
-    "ufo": "^1.6.1",
-    "unctx": "^2.5.0"
+    "ufo": "^1.6.4",
+    "unctx": "^3.0.1"
   },
   "devDependencies": {
-    "@types/node": "^25.0.3",
+    "@types/node": "^26.2.0",
     "tsup": "^8.5.1",
-    "tsx": "^4.21.0"
+    "tsx": "^4.23.12"
   },
-  "packageManager": "pnpm@10.26.1"
+  "packageManager": "bun@1.4.0"
 }
